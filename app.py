@@ -1,3 +1,4 @@
+"""
 파이프라인
     A  process_video(video, out_dir)    -> landmarks.csv, skeleton.mp4 (+ landmarks_pixels.csv, metadata.json)
        a_input.load_a_csv(...)          -> 픽셀 좌표 + 쓰면 안 되는 좌표 빈칸 처리 (B, C, E가 같은 방식으로 읽음)
