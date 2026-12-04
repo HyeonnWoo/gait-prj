@@ -1,0 +1,11 @@
+streamlit>=1.40
+numpy
+pandas
+plotly
+pillow
+opencv-python-headless
+mediapipe
+matplotlib
+imageio
+imageio-ffmpeg
+scipy
